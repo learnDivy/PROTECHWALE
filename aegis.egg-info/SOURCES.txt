@@ -1,0 +1,14 @@
+setup.py
+aegis/__init__.py
+aegis.egg-info/PKG-INFO
+aegis.egg-info/SOURCES.txt
+aegis.egg-info/dependency_links.txt
+aegis.egg-info/top_level.txt
+aegis/pqc/__init__.py
+aegis/pqc/audit_log.py
+aegis/pqc/audit_signer.py
+tests/__init__.py
+tests/unit/__init__.py
+tests/unit/exp1_determinism.py
+tests/unit/exp5_audit_integrity.py
+tests/unit/test_audit__signer.py
